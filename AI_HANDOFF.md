@@ -1,10 +1,11 @@
 # AI handoff
 
-Last updated: 2026-12-14
+Last updated: 2026-12-15
 
 ## Current state
 
 - Branch: main
+- Latest commit on origin/main when this was updated: dbe2253 ("Documentation")
 - Code: none. The repository started empty. Only documentation exists.
 - Tests: none exist, none were run.
 - CI: none configured.
@@ -14,12 +15,13 @@ Last updated: 2026-12-14
 
 - Read the Codes Betwixt context package (snapshot 2026-12-14 18:30 UTC).
 - Verified the repository was empty before this work.
-- Added README.md, docs/PROJECT_CONTEXT.md, docs/DECISIONS.md and this file.
+- Added README.md, docs/PROJECT_CONTEXT.md, docs/DECISIONS.md and this file. The owner pushed them. They first landed in the repo root, then were moved into docs/.
+- Owner approved the 7 core decisions in Codes Betwixt.
+- Owner approved the gameplay numbers (timing windows, scoring, difficulty). See docs/DECISIONS.md.
 
 ## Not done
 
 - No game code of any kind.
-- The 7 technical decisions are still proposed. The owner will approve them in Codes Betwixt.
 - Songs and charts are undecided on purpose.
 
 ## Known gaps and risks
@@ -30,6 +32,6 @@ Last updated: 2026-12-14
 
 ## Next steps
 
-1. Owner approves or edits the proposed decisions.
-2. Pick the next small task, likely "Define BeatSync MVP Gameplay" in more detail (timing windows, difficulty values).
-3. Only then start the game interface, with the song and chart choice made first or stubbed.
+1. Build a tiny playable prototype: four lanes, metronome placeholder beat, judgments and score using the approved numbers.
+2. Add difficulty selection and local high scores.
+3. Decide songs and charts only when the owner brings it up.
